@@ -1,0 +1,199 @@
+{
+  "base_prism": {
+    "edit": "local",
+    "strategy": "mnn",
+    "symmetric": true,
+    "keep_min": 0.3,
+    "mask": {
+      "kind": "clip",
+      "phrases": "all",
+      "gamma": 4.0,
+      "tau": 0.5,
+      "hard": false,
+      "hard_thr": 0.5,
+      "seed": 0
+    },
+    "fallback": {
+      "enabled": true,
+      "cov_lo": 0.02,
+      "cov_hi": 1.01,
+      "conf_min": 0.5,
+      "target": "global"
+    },
+    "lam_e": 0.5,
+    "lam_p": 0.5,
+    "norm": "zscore"
+  },
+  "systems": {
+    "A1 Stage I only": {
+      "params": {},
+      "devA_Avg": 42.525
+    },
+    "C-B4 DINO-global only (rerank)": {
+      "params": {},
+      "devA_Avg": 27.35
+    },
+    "C-B5 s1+DINO-global": {
+      "params": {
+        "lam": 0.2
+      },
+      "devA_Avg": 42.70833333333333
+    },
+    "C-B5b s1+text+DINO-global": {
+      "params": {
+        "le": 0.0,
+        "lp": 0.2
+      },
+      "devA_Avg": 42.70833333333333
+    },
+    "C-B6 RRF(s1,DINO)": {
+      "params": {
+        "k": 5
+      },
+      "devA_Avg": 40.7
+    },
+    "C-B6b RRF(s1,text,DINO)": {
+      "params": {
+        "k": 10
+      },
+      "devA_Avg": 41.241666666666674
+    },
+    "A2 s1+edit(local)": {
+      "params": {
+        "lam": 0.3
+      },
+      "devA_Avg": 42.95
+    },
+    "A3 s1+global-DINO preservation": {
+      "params": {
+        "lam": 0.2
+      },
+      "devA_Avg": 42.70833333333333
+    },
+    "A4 s1+unmasked dense preservation": {
+      "params": {
+        "lam": 0.2
+      },
+      "devA_Avg": 42.925
+    },
+    "A5 s1+masked dense preservation (no edit)": {
+      "params": {
+        "lam": 0.3
+      },
+      "devA_Avg": 42.86666666666667
+    },
+    "A6 full w/o localisation (=C-B7 dense unmasked)": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.75
+      },
+      "devA_Avg": 43.83333333333333
+    },
+    "A7 full w/o fallback": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.99166666666666
+    },
+    "A8 PRISM (full)": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 44.00833333333334
+    },
+    "A8-global-edit": {
+      "params": {
+        "le": 0.0,
+        "lp": 0.3
+      },
+      "devA_Avg": 42.86666666666667
+    },
+    "A8-global-edit+global-DINO (=C-B5b)": {
+      "params": {
+        "le": 0.0,
+        "lp": 0.2
+      },
+      "devA_Avg": 42.70833333333333
+    },
+    "A8-local-edit+global-DINO": {
+      "params": {
+        "le": 0.75,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.483333333333334
+    },
+    "A8-hard-mask": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.891666666666666
+    },
+    "A8-prior-mask": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.69166666666666
+    },
+    "A8-lexicon-phrases-only": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.8
+    },
+    "A8-random-mask (matched cov, seed 0)": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.75
+      },
+      "devA_Avg": 43.69166666666667
+    },
+    "A8-random-mask (matched cov, seed 1)": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.791666666666664
+    },
+    "A8-random-mask (matched cov, seed 2)": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.77499999999999
+    },
+    "A8-corr-aligned": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.68333333333334
+    },
+    "A8-corr-nn": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.66666666666667
+    },
+    "A8-corr-local": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 43.583333333333336
+    },
+    "A8-corr-mnn": {
+      "params": {
+        "le": 0.5,
+        "lp": 0.5
+      },
+      "devA_Avg": 44.00833333333334
+    }
+  },
+  "K": 100
+}

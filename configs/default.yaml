@@ -1,0 +1,35 @@
+# PRISM default configuration. Every experiment config overrides a subset of these keys.
+seed: 0
+
+data:
+  fashioniq_root: data/fashioniq
+  caption_join: and          # "<c1> and <c2>" (CLIP4Cir / Pic2Word / SEARLE convention)
+
+dev:
+  n_queries: 2000            # per category, sampled from the official TRAIN split
+  seed_a: 11                 # devA: tuning
+  seed_b: 22                 # devB: held-out confirmation (disjoint queries)
+  seed_c: 33                 # devC: Round II untouched confirmation (all remaining train triplets)
+
+preprocess:
+  size: 224
+  mode: pad                  # pad-to-square (white) then resize; "crop" = CLIP default centre crop
+  pad_value: 255
+  fg_threshold: 240
+
+encoders:
+  clip_model: ViT-L-14-quickgelu
+  clip_pretrained: openai
+  dino_model: dinov2_vitb14_reg
+  dense_variant: clearclip   # vanilla | maskclip | clearclip (derived from cached last-block input)
+
+first_stage:
+  method: clip_sum           # composed query = normalise(alpha*img + (1-alpha)*txt)
+  alpha: 0.5                 # tuned on devA
+  text_template: "{caption}" # tuned on devA
+  K: 100                     # candidate pool size passed to Stage II
+
+prism:
+  lambda_edit: 1.0
+  lambda_preserve: 1.0
+  normalize: zscore          # per-query, over the candidate pool

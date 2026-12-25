@@ -1,0 +1,49 @@
+{
+ "system": "R3-A7 final candidate (absolute comparatives + unspecified agreement)",
+ "weights": {
+  "s1": 1.0,
+  "e_loc": 0.2,
+  "s_dino": 0.2,
+  "e_A3abs": 0.75,
+  "p_unspec": 0.5
+ },
+ "intent_config": {
+  "delta": 0.0,
+  "tau": 0.5,
+  "lab_lightness": true,
+  "lab_colorfulness": true
+ },
+ "components": {
+  "s1": "Stage I v2 score (PDV-F LinCIR, configs/stage1_v2.json), top-100 pool",
+  "e_loc": "ClearCLIP localised phrase evidence (as PRISM v2)",
+  "s_dino": "DINOv2 CLS cosine (as PRISM v2)",
+  "e_A3abs": "mean over parsed atoms of z-scored evidence: required values log p(V); prohibited values log(1-p(V)); comparatives d*m_c (ordinal expectation, CLIP prompt-pair scalars, CIELAB lightness/chroma)",
+  "p_unspec": "mean Bhattacharyya agreement of zero-shot attribute distributions over families the instruction does not mention (v3 parser + v2 lexicon)"
+ },
+ "K": 100,
+ "selected_by": "pre-declared rule (E-R3-4): best devA A-system, components costing < 0.1 devA dropped; confirmed on devB vs frozen v2 and simplified v2",
+ "devA_Avg_in_sample": 48.94166666666666,
+ "devB_Avg": 48.91,
+ "sha256": {
+  "src/prism/attributes/intent.py": "89ca31e59d6e8efac769553f171856a16eab81b9e00f71ff391df073db542f07",
+  "src/prism/reranking/intent_scoring.py": "849561908dcf0356b812d7cb6ccbc3a50dfe14be24188c9c8816c063a31ad65d",
+  "src/prism/attributes/measure.py": "7eeb6327e89a8321fb53c64803486d6c8817b35168d1a519072af80289d4c719",
+  "configs/r3_systems_frozen.json": "7d6c4f9c7b7f64d7f3cbd559492d1c5c7bccc6fc152ac9e1628a43efcb3409b9",
+  "configs/stage1_v2.json": "7d24ff74323096a1dad66acb32d6a3ced526d315fb1a299682df27285e536bdc"
+ },
+ "attribute_tables": {
+  "devA_dress.pt": "c8e653f68914c50e",
+  "devA_shirt.pt": "ace2721d34e6e9a9",
+  "devA_toptee.pt": "325bdfa2ffb4de41",
+  "devB_dress.pt": "05c293e7d5e9ecd9",
+  "devB_shirt.pt": "68e4754da972be86",
+  "devB_toptee.pt": "df8b3a6b6a8696a7",
+  "devC_dress.pt": "66555f67eeaa27d1",
+  "devC_shirt.pt": "d9813f1810a257f3",
+  "devC_toptee.pt": "69930933e3292b80",
+  "val_dress.pt": "a25b95fb5e660ddd",
+  "val_shirt.pt": "26c06eab1e6bbc30",
+  "val_toptee.pt": "2fba3f32062e743c"
+ },
+ "parser_rules_frozen_before_test_eval": "b9f152d34b49074d (rule code unchanged since; test-half outputs re-verified identical)"
+}

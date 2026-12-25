@@ -1,0 +1,50 @@
+{
+  "prism": {
+    "edit": "local",
+    "strategy": "mnn",
+    "symmetric": true,
+    "keep_min": 0.3,
+    "mask": {
+      "kind": "clip",
+      "phrases": "all",
+      "gamma": 4.0,
+      "tau": 0.5,
+      "hard": false,
+      "hard_thr": 0.5,
+      "seed": 0
+    },
+    "fallback": {
+      "enabled": true,
+      "cov_lo": 0.02,
+      "cov_hi": 1.01,
+      "conf_min": 0.5,
+      "target": "global"
+    },
+    "lam_e": 0.5,
+    "lam_p": 0.5,
+    "norm": "zscore"
+  },
+  "baselines": {
+    "C-B4_dino_only": {},
+    "C-B5_s1+dino": {
+      "lp": 0.2
+    },
+    "C-B5b_s1+text+dino": {
+      "le": 0.0,
+      "lp": 0.2
+    },
+    "C-B6_rrf_s1+dino": {
+      "k": 5
+    },
+    "C-B6b_rrf_s1+text+dino": {
+      "k": 10
+    },
+    "C-B7_dense_unmasked": {
+      "strategy": "mnn|sym",
+      "le": 0.5,
+      "lp": 0.75
+    }
+  },
+  "K": 100,
+  "tuned_on": "devA"
+}

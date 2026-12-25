@@ -1,0 +1,204 @@
+{
+  "tuned_on": "devA",
+  "systems": {
+    "R0 Stage I v2": {
+      "weights": {
+        "s1": 1.0
+      },
+      "devA_Avg": 47.233333333333334
+    },
+    "R1 +edit(local)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.1
+      },
+      "devA_Avg": 47.38333333333333
+    },
+    "R2 +edit +DINO-global (v1-style global)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.3
+      },
+      "devA_Avg": 47.69166666666667
+    },
+    "R2b +DINO-global only": {
+      "weights": {
+        "s1": 1.0,
+        "s_dino": 0.2
+      },
+      "devA_Avg": 47.483333333333334
+    },
+    "R3 +edit +dense unmasked": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "dense": 0.3
+      },
+      "devA_Avg": 47.61666666666666
+    },
+    "R4 +edit +dense v1 spatial mask (PRISM v1 Stage II)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "dense_masked_v1": 0.2
+      },
+      "devA_Avg": 47.60000000000001
+    },
+    "R5 +edit +dense random mask": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "dense_masked_random": 0.2
+      },
+      "devA_Avg": 47.55
+    },
+    "R6 +edit +DINO +attr-selective": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "attr_selective": 0.2
+      },
+      "devA_Avg": 47.983333333333334
+    },
+    "R6u +edit +DINO +attr-uniform": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.2,
+        "attr_uniform": 0.2
+      },
+      "devA_Avg": 47.83333333333333
+    },
+    "R6s +edit +DINO +attr-shuffled": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.3,
+        "attr_shuffled": 0.2
+      },
+      "devA_Avg": 47.766666666666666
+    },
+    "R6r +edit +DINO +attr-random-suppression": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.2,
+        "attr_randsupp": 0.2
+      },
+      "devA_Avg": 47.84166666666667
+    },
+    "R6c +edit +DINO +attr-colour-only": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.3,
+        "attr_coloronly": 0.1
+      },
+      "devA_Avg": 47.83333333333334
+    },
+    "R6i +edit +DINO +attr-inverse": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.3,
+        "attr_inverse": 0.0
+      },
+      "devA_Avg": 47.69166666666667
+    },
+    "R6x +edit +attr-selective (no DINO)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "attr_selective": 0.2
+      },
+      "devA_Avg": 47.68333333333334
+    },
+    "R6m +edit +DINO +attr-selective +dense v1 mask": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.2,
+        "attr_selective": 0.3,
+        "dense_masked_v1": 0.1
+      },
+      "devA_Avg": 48.05833333333334
+    },
+    "R7 +edit +attr-edit +DINO": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "e_attr": 0.3,
+        "s_dino": 0.3
+      },
+      "devA_Avg": 48.04166666666667
+    },
+    "R7a +edit +attr-edit +DINO +attr-selective": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "e_attr": 0.2,
+        "s_dino": 0.2,
+        "attr_selective": 0.3
+      },
+      "devA_Avg": 48.375
+    },
+    "R8 +edit +DINO +CLIP-img colour-selective": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.3,
+        "s_img_colorsel": 0.2
+      },
+      "devA_Avg": 47.724999999999994
+    },
+    "R8u +edit +DINO +CLIP-img": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.3,
+        "s_dino": 0.2,
+        "s_img": 0.2
+      },
+      "devA_Avg": 47.75833333333333
+    },
+    "R7u +edit +attr-edit +DINO +attr-uniform": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "e_attr": 0.3,
+        "s_dino": 0.2,
+        "attr_uniform": 0.2
+      },
+      "devA_Avg": 48.150000000000006
+    },
+    "R7s +edit +attr-edit +DINO +attr-shuffled": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "e_attr": 0.2,
+        "s_dino": 0.2,
+        "attr_shuffled": 0.2
+      },
+      "devA_Avg": 48.108333333333334
+    }
+  },
+  "diag_target_z": {
+    "s1": 1.7405385573705037,
+    "e_loc": 0.6319024165471395,
+    "e_attr": 0.39679495493570965,
+    "s_txt": 0.7465119560559591,
+    "s_dino": 0.4249667326609294,
+    "s_img": 0.5666534304618835,
+    "s_img_colorsel": 0.5828908085823059,
+    "dense": 0.33723174532254535,
+    "dense_masked_v1": 0.3591717580954234,
+    "dense_masked_random": 0.33298566937446594,
+    "attr_selective": 0.4979315797487895,
+    "attr_uniform": 0.4193694591522217,
+    "attr_shuffled": 0.385591596364975,
+    "attr_randsupp": 0.40032729506492615,
+    "attr_coloronly": 0.4434194068113963,
+    "attr_inverse": 0.08179648344715436
+  }
+}

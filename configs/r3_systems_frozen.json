@@ -1,0 +1,266 @@
+{
+  "tuned_on": "devA",
+  "lab_for_lightness_colorfulness": true,
+  "base_fixed": {
+    "s1": 1.0,
+    "e_loc": 0.2,
+    "s_dino": 0.2
+  },
+  "systems": {
+    "R3-A1 v3 parser, v2-style evidence": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A1": 0.75,
+        "p_uni": 0.3
+      },
+      "wE": 0.75,
+      "wP": 0.3,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.45
+    },
+    "R3-A2 + prohibited values": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A2": 0.75,
+        "p_uni": 0.5
+      },
+      "wE": 0.75,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.474999999999994
+    },
+    "R3-A3a + comparatives (absolute)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3abs": 0.75,
+        "p_uni": 0.5
+      },
+      "wE": 0.75,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.891666666666666
+    },
+    "R3-A3 + comparatives (reference-relative)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.75,
+        "p_uni": 0.5
+      },
+      "wE": 0.75,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.900000000000006
+    },
+    "R3-A4 explicit preservation only": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.5,
+        "p_explicit": 0.0
+      },
+      "wE": 0.5,
+      "wP": 0.0,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.50833333333334
+    },
+    "R3-A5 unspecified, uniform": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.75,
+        "p_unspec": 0.5
+      },
+      "wE": 0.75,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 49.025
+    },
+    "R3-A5c unspecified, confidence-weighted": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.5,
+        "p_conf": 0.3
+      },
+      "wE": 0.5,
+      "wP": 0.3,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.991666666666674
+    },
+    "R3-A6 edit-gated uniform preservation": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.5,
+        "p_uni_gated@0.0/0.5": 0.0
+      },
+      "wE": 0.5,
+      "wP": 0.0,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.50833333333334
+    },
+    "R3-A6c edit-gated confidence preservation": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.1,
+        "p_conf_gated@0.0/0.5": 0.5
+      },
+      "wE": 0.1,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.56666666666666
+    },
+    "R3-A6n no attribute preservation": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.5
+      },
+      "wE": 0.5,
+      "wP": 0.0,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.50833333333334
+    },
+    "R3-C1 shuffled requirements": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel_shuf@0.0/0.5": 0.1,
+        "p_uni": 0.1
+      },
+      "wE": 0.1,
+      "wP": 0.1,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 47.891666666666666
+    },
+    "R3-C2 random family suppression (matched budget)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.75,
+        "p_randsupp": 0.2
+      },
+      "wE": 0.75,
+      "wP": 0.2,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.775000000000006
+    },
+    "R3-C4 gate from shuffled requirements": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3rel@0.0/0.5": 0.5,
+        "p_uni_gated_shuf@0.0/0.5": 0.0
+      },
+      "wE": 0.5,
+      "wP": 0.0,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.50833333333334
+    },
+    "R3-C3 B2 + fixed identity penalty": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "e_attr": 0.3,
+        "s_dino": 0.2,
+        "attr_uniform": 0.2,
+        "id_pen": 0.3
+      },
+      "wE": 0.0,
+      "wP": 0.0,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.3,
+      "devA_Avg": 48.25833333333333
+    },
+    "R3-A7 final candidate (absolute comparatives + unspecified agreement)": {
+      "weights": {
+        "s1": 1.0,
+        "e_loc": 0.2,
+        "s_dino": 0.2,
+        "e_A3abs": 0.75,
+        "p_unspec": 0.5
+      },
+      "wE": 0.75,
+      "wP": 0.5,
+      "hinge": [
+        0.0,
+        0.5
+      ],
+      "wX": 0.0,
+      "devA_Avg": 48.94166666666666
+    }
+  }
+}
